@@ -1,0 +1,46 @@
+.main-container {
+    height: 100vh;
+    background-image:  linear-gradient(to bottom right, #00C0FF, #4218B8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.heading {
+    color: red;
+    font-size: 25px;
+    margin: 10px;
+
+    text-align: center;
+}
+
+.main-sub-container {
+    width: 200px;
+    text-align: left;
+    /* border: 1px solid green; */
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    
+}
+
+.demo-image-content {
+    height: 170px;
+    width: 170px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.profile-pic-container {
+    height: 170px;
+    width: 170px;
+    border-radius: 20px;
+    padding: 10px;
+    border: 2px solid green;
+    cursor: pointer;
+
+}
